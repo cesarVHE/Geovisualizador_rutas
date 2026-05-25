@@ -1,0 +1,86 @@
+/* Reset básico para asegurar que ocupe toda la pantalla */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+}
+
+/* El mapa se expande al 100% del visor del navegador */
+#map {
+    height: 100vh;
+    width: 100vw;
+}
+
+/* Panel flotante de controles */
+.custom-control {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 1000; /* Obliga al panel a estar por encima del mapa */
+    background: rgba(255, 255, 255, 0.95);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    width: 250px;
+}
+
+.custom-control h3 {
+    margin: 0 0 12px 0;
+    font-size: 15px;
+    color: #2c3e50;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 6px;
+}
+
+.control-group {
+    margin-bottom: 12px;
+}
+
+.control-group label {
+    display: block;
+    font-size: 11px;
+    margin-bottom: 4px;
+    color: #7f8c8d;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+/* Estilo unificado para botones y selectores */
+button, select, .upload-btn {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccd1d1;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+    font-size: 13px;
+    box-sizing: border-box;
+    transition: background 0.2s ease;
+}
+
+button:hover, select:hover {
+    background: #f2f4f4;
+}
+
+/* Diseño llamativo para el botón de carga de Strava */
+.upload-btn {
+    display: inline-block;
+    background: #007bef;
+    color: white;
+    border: none;
+    font-weight: bold;
+    text-align: center;
+}
+
+.upload-btn:hover {
+    background: #0056b3;
+}
+
+#status-info {
+    font-size: 11px;
+    color: #95a5a6;
+    text-align: right;
+    margin-top: 5px;
+}
